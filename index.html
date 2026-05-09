@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Portofolio</h1>
+        <nav>
+            <a href="#Art">Art</a>
+            <a href="#Music">Music</a>
+            <a href="#Contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section id="hero">
+        <h2> Hello, I'm Pookiraa</h2>
+        <p> Digital artist and Music Producer</p>
+    </section>
+
+    <section id="Art">
+        <h2> Character Design & Ilustration</h2>
+        <div class="Gallery">
+            <!-- Gambar -->
+             <div class="card">
+                <img src="Monika.png" alt="Monika DDLC">
+            </div>
+        </div>
+    </section>
+
+    <section id="Music">
+        <h2> Music Discography</h2>
+        <div class="Music-grid">
+            <div class="Video-container">
+                <iframe src="https://www.youtube.com/embed/7GK-3RssVUE?si=e_sYUjmyZtTz0Hdj" title="YouTube video player" frameborder="0"allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="Contact">
+        <h2> Let's connect</h2>
+        <p>Interested in collaborating or commissioning? Contact me at</p>
+        <div class="social-links">
+            <a href="https://www.youtube.com/@Pookiraaa" target="_blank" class="btn">Youtube</a>
+            <a href="#" onclick="alert('Discord Username: kiranav12')" class="btn">Discord</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Portofolio</p>
+    </footer>
+</body>
+
+<script>
+    const images = document.querySelectorAll('.card img');
+
+    images.forEach(img => {
+        img.addEventListener('click', () => {
+            window.open(img.src, '_blank');
+        });
+    });
+</script>
+</html>
